@@ -1,0 +1,5 @@
+# Ignore compiled Java class files
+*.class
+
+# Ignore automatically generated logs directory
+logs/
